@@ -1,0 +1,11 @@
+[project]
+name = "solar-investment"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.community-solar]
+path = "contracts/community-solar.clar"
+depends_on = []
